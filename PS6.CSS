@@ -1,0 +1,27 @@
+nav {
+  background-color: black;
+  height: 30px;
+}
+a {
+  margin-right: 0px;
+}
+#ab {
+  width: 1000px;
+  height: 300px;
+  border: solid black 1px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  /* flex-direction: ; */
+  justify-content: center;
+align-items: self-start;
+  /* flex-grow: 30%; */
+  
+  
+}
+#b {
+  height: 200px; 
+  background-color: aqua;
+  border: black solid 1px;
+  align-items: center;
+}
